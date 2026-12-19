@@ -26,3 +26,7 @@ Mall Customer Segmentation Dataset (Kaggle)
 - Elbow plot
 - Cluster visualization
 - Segmented customer CSV
+
+## Setup Note
+- `Mall_Customers.csv` is not bundled in this repository; download the Kaggle dataset into the repo root before re-running `Task12_KMeans_Customer_Segmentation.ipynb`.
+- Completed as part of the Elevate Labs AI & ML Internship (guided learning assignment).
